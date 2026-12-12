@@ -1,111 +1,51 @@
-# 👋 Hi, I'm Rohit Gawande!
-
-🌟 Aspiring Software Developer | Java Enthusiast | Web Development Explorer
-
----
-
-## 🚀 About Me
-
-Hello! I'm a passionate Software Developer with a strong focus on **Java-based backend development** and **enterprise web applications**. I enjoy exploring new technologies and building projects that solve real-world problems.
-
-### 🌱 Currently Learning:
-
-* **Full Stack Java Development**: Mastering **JSP, Servlets, JDBC, Hibernate, Spring Core** to create scalable enterprise applications.
-* **Web Development**: Designing dynamic, responsive UIs using **HTML, CSS, JavaScript**, and integrating with backend systems.
-* **System Design**: Understanding architectures for scalable, high-performance software solutions.
+<img src="./rohit.gif" width="100%" alt="Rohit Gawande · Java Backend Developer · Nagpur, India">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohitGawande&layout=compact&theme=tokyonight&hide_border=true" alt="Languages Progress Bar" />
+<a href="https://www.linkedin.com/in/rohit-gawande-b079192a9/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/RohitGawande?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7256cb?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+<a href="https://hashnode.com/@rohit253"><img src="https://img.shields.io/badge/Hashnode-2348ab?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"></a>
 </p>
 
----
+<p align="center"><strong>🟢 Open to junior Java roles</strong> · Nagpur · Pune · Mumbai · Remote India</p>
 
-## 🛠️ Tech Stack
+## 👋 Hey, I'm Rohit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JSP-FF6F61?style=for-the-badge&logo=java&logoColor=white" alt="JSP" />
-  <img src="https://img.shields.io/badge/Servlets-6DB33F?style=for-the-badge&logo=java&logoColor=white" alt="Servlets" />
-  <img src="https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="JDBC" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
-  <img src="https://img.shields.io/badge/Spring_Core-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Core" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+I got my first look at production software while supporting an XBRL application at **IRIS Business Services**. I used SQL to check records and monitored database and email services. Now I build Java web apps and explore what happens between a click in the browser and a row in MySQL.
 
----
+## 💧 [Water Quality Monitoring System](https://github.com/RohitGawande/Water-Quality-Monitoring-System-SpringBoot)
 
-## 💻 Projects
+**What happens when someone reports muddy tap water?** They add a location, describe the issue and optionally attach a photo. An administrator reviews the complaint, and the resident can track its status.
 
-### **1. Water Quality Monitoring System**
+<img src="./flow.gif" width="100%" alt="A report travels from the user form through the controller, service and repository to MySQL">
 
-**Tech Stack**: Core Java, JDBC, Servlet, JSP, Hibernate, Spring Core, MySQL
+I built this twice. The [first version](https://github.com/RohitGawande/Water-Quality-Monitoring-System) used Servlets and JDBC. In the [Spring Boot version](https://github.com/RohitGawande/Water-Quality-Monitoring-System-SpringBoot), I moved the business rules into a service and used Spring Data JPA to store complaints.
 
-![Water Quality Monitoring](https://github.com/RohitGawande/Water-Quality-Monitoring-System/raw/main/screenshots/water-quality-dashboard.png)
+<details>
+<summary><b>🔍 Follow a request through the Java code</b></summary>
 
-**Live Demo**: [Water Quality System Demo](https://rohitgawande.github.io/water-quality-demo)
-**Source Code**: [GitHub Repository](https://github.com/RohitGawande/Water-Quality-Monitoring-System)
+- **PortalController** receives the form submission.
+- **PortalService** handles the complaint workflow.
+- **ComplaintRepository** gives the service access to complaint records.
+- **UploadStorage** handles uploaded files.
 
-**Overview**: Developed a **real-time water quality monitoring system** to track water parameters across multiple locations, providing insights and alerts to improve public health.
+For the tests, start with `PortalServiceTest` and `UploadStorageTest`.
 
-**Key Features**:
+</details>
 
-* 🔌 **Backend**: Implemented **JSP/Servlet-based dynamic web application** with **Hibernate** for ORM and **Spring Core** for modular architecture.
-* 💾 **Database**: Managed data efficiently using **JDBC and MySQL**.
-* 📊 **Frontend**: Interactive pages displaying water quality data, reports, and alerts.
-* 🔒 **Security**: Input validation and session management for secure access.
+## ⚡ My toolkit
 
----
+![Java](https://img.shields.io/badge/Java-ed742c?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-318343?style=for-the-badge&logo=springboot&logoColor=white) ![Spring MVC](https://img.shields.io/badge/Spring_MVC-417e31?style=for-the-badge&logo=spring&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-246645?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-605a4a?style=for-the-badge&logo=hibernate&logoColor=white) 
 
-### **2. Portfolio Projects**
+![MySQL](https://img.shields.io/badge/MySQL-12678a?style=for-the-badge&logo=mysql&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-2f509a?style=for-the-badge&logo=&logoColor=white) ![JSP](https://img.shields.io/badge/JSP-7846af?style=for-the-badge&logo=&logoColor=white) ![Servlets](https://img.shields.io/badge/Servlets-954173?style=for-the-badge&logo=&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-ac2854?style=for-the-badge&logo=apachemaven&logoColor=white) ![Git](https://img.shields.io/badge/Git-d5492c?style=for-the-badge&logo=git&logoColor=white) 
 
-**Tech Stack**: Core Java, JSP, Servlets, JDBC, Hibernate, Spring Core, MySQL
+![HTML5](https://img.shields.io/badge/HTML5-ba411d?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-325ec4?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-f6d44a?style=for-the-badge&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7243bf?style=for-the-badge&logo=bootstrap&logoColor=white) 
 
-![Portfolio Projects](https://github.com/RohitGawande/Portfolio/raw/main/screenshots/portfolio-dashboard.png)
+## 🌱 Currently building my skills
 
-**Live Demo**: [Portfolio Demo](https://rohitgawande.github.io/portfolio-demo)
-**Source Code**: [GitHub Repository](https://github.com/RohitGawande/Portfolio)
+- **Backend** · Building REST endpoints with Spring Boot.
+- **Problem solving** · Practising DSA in Java, from array problems to linked lists.
+- **[Personal portfolio](https://github.com/RohitGawande/Portfolio)** · A Java site with a database-backed project showcase and contact form.
 
-**Overview**: Built an **enterprise-level personal portfolio** showcasing my projects, skills, and achievements using **JSP/Servlets** for dynamic content and **Hibernate/Spring Core** for backend management.
+🎓 **B.Tech in Computer Science and Engineering** · Priyadarshini College of Engineering, Nagpur · 2025
 
-**Key Features**:
-
-* 🏗 **Project Showcase**: Dynamically displays projects from a database with descriptions, tech stack, and links.
-* 📜 **Resume & Certifications**: Secure upload and display of personal resume and certifications.
-* ✉️ **Contact Form**: Messages stored in **MySQL** for follow-up.
-* 🔧 **Admin Dashboard**: CRUD operations for projects and messages using **Hibernate** and **Spring Core**.
-
----
-
-## 🏆 Achievements
-
-* 🎯 **100 Days of Coding Challenge**: Strengthened problem-solving in **Java and DSA**, built small real-world projects daily.
-* ✍️ **Hashnode Blogging**: Published tutorials and guides on **Java, Web Development, and System Design** for 500+ readers monthly.
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RohitGawande&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-</p>
-
-[![Hashnode Badge](https://img.shields.io/badge/Hashnode-Blogging-blue?style=for-the-badge\&logo=hashnode\&logoColor=white)](https://hashnode.com/@rohit253)
-
----
-
-## 📊 GitHub Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohitGawande&layout=compact&theme=tokyonight" alt="Top Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RohitGawande&theme=tokyonight" alt="Profile Details" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rohit-gawande-b079192a9"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/RohitGawande"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://hashnode.com/@rohit253"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
-</p>
-
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/rohit-gawande-b079192a9/) · [Browse my code ↗](https://github.com/RohitGawande?tab=repositories)
